@@ -24,9 +24,9 @@ PHONE = "(303) 500-4122"
 # English <title> (<= 60 chars) and meta description (<= 155 chars) per page.
 EN = {
     "index.html": ("Bilingual DMV Help Denver | Proxy, Notary, Translations",
-                   "Bilingual DMV paperwork help in Denver: forms typed from $55, DMV proxy from $95, $10 notary at Community Hubs. Call or WhatsApp (303) 500-4122."),
+                   "Bilingual DMV paperwork help in Denver: forms typed from $55, DMV proxy $130 flat, $10 notary at Community Hubs. Call or WhatsApp (303) 500-4122."),
     "services.html": ("DMV Prep, Proxy, Notary & Translation Prices | Ayuda DMV",
-                      "Flat prices for Colorado DMV paperwork: forms typed from $55, DMV proxy from $95, bonded title prep $150, notary and certified translations."),
+                      "Flat prices for Colorado DMV paperwork: forms typed from $55, DMV proxy $130 flat, bonded title prep $150, notary and certified translations."),
     "about.html": ("About David Quintana, Colorado Notary Public | Ayuda DMV",
                    "Meet David Quintana, founder of Ayuda DMV: commissioned Colorado Notary Public offering bilingual DMV help and certified translations in Denver."),
     "contact.html": ("Contact & Appointments | Ayuda DMV (303) 500-4122",
